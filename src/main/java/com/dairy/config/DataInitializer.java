@@ -28,16 +28,16 @@ public class DataInitializer implements CommandLineRunner {
         if (!userRepository.existsByEmail("FarmsPureDairy@gmail.com")) {
             User admin = User.builder()
                     .fullName("Admin")
-                    .email("FarmsPureDairy@gmail.com")
-                    .phone("9999999991")
-                    .password("FarmPure@123")
+                    .email("xyz@gmail.com")
+                    .phone("9999999999")
+                    .password("xyz@123")
                     .role(User.Role.ADMIN)
                     .build();
             userRepository.save(admin);
             System.out.println("========================================");
             System.out.println("  DEFAULT ADMIN CREATED");
-            System.out.println("  Email   : FarmsPureDairy@gmail.com");
-            System.out.println("  Password: FArmPure@123");
+            System.out.println("  Email   : user@gmail.com");
+            System.out.println("  Password: user@123");
             System.out.println("========================================");
         }
 
